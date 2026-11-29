@@ -20,6 +20,8 @@ nltk>=3.8.1
 rouge-score>=0.1.2
 sacrebleu>=2.4.0
 evaluate>=0.4.1
+pycocoevalcap>=1.2      # METEOR 1.5 chính thức như bài báo (cần cài Java: java -version)
+pytest>=7.4
 
 # Visualization & Web Demo
 matplotlib>=3.7.0
