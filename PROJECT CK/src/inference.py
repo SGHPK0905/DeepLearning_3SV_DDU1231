@@ -392,7 +392,10 @@ def load_captioning_model(checkpoint_path: str, device: Optional[torch.device] =
                 )
             cls_path = MODEL_REGISTRY[name]
         cls = _import_class(cls_path)
-        model = cls(**ckpt.get("model_kwargs", {}))
+        model_kwargs = ckpt.get("model_kwargs")
+        if model_kwargs is None:
+            model_kwargs = ckpt.get("config", {})
+        model = cls(**model_kwargs)
         model.load_state_dict(state_dict)
         meta.update({k: v for k, v in ckpt.items() if k not in ("model_state_dict", "state_dict", "optimizer_state_dict")})
         meta["model_class"] = cls_path

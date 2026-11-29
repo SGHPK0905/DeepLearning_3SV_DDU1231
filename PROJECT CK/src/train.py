@@ -60,17 +60,20 @@ def set_seed(seed: int) -> None:
 def build_model_from_args(args, vocab_size: int) -> Tuple[nn.Module, str, Dict[str, Any], str]:
     """Khởi tạo model và trả về (model, model_class_path, model_kwargs, input_type)."""
     if args.model == "baseline":
-        from src.models.baseline_cnn_lstm import ShowAndTell
+        from src.models.baseline_cnn_lstm import BaselineCNNLSTM
 
-        cls_path = "src.models.baseline_cnn_lstm.ShowAndTell"
+        cls_path = "src.models.baseline_cnn_lstm.BaselineCNNLSTM"
         kwargs = {
             "vocab_size": vocab_size,
-            "feat_dim": 2048,
+            "feature_dim": 2048,
             "embed_dim": args.embed_dim,
             "hidden_dim": args.decoder_dim,
             "dropout": args.dropout,
+            "pad_idx": 0,
+            "start_idx": 1,
+            "end_idx": 2,
         }
-        model = ShowAndTell(**kwargs)
+        model = BaselineCNNLSTM(**kwargs)
         input_type = getattr(model, "input_type", "global")
         return model, cls_path, kwargs, input_type
 
