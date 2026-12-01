@@ -229,8 +229,13 @@ def train_one_epoch(
                 )
             loss = criterion(logits.reshape(-1, logits.size(-1)), targets.reshape(-1))
             if alphas is not None and attn_reg > 0.0:
-                # Doubly stochastic attention regularization (Xu et al., 2015)
-                loss = loss + attn_reg * ((1.0 - alphas.sum(dim=1)) ** 2).mean()
+                # Doubly stochastic attention regularization (Xu et al., 2015), bỏ qua vị trí <pad>
+                if alphas.dim() == 3:
+                    valid_mask = (targets != criterion.ignore_index).to(alphas.dtype).unsqueeze(-1)
+                    masked_alphas = alphas * valid_mask
+                else:
+                    masked_alphas = alphas
+                loss = loss + attn_reg * ((1.0 - masked_alphas.sum(dim=1)) ** 2).mean()
 
         scaler.scale(loss).backward()
         if grad_clip > 0:
@@ -271,7 +276,12 @@ def validate_loss(
             logits, alphas = _unpack_model_output(out)
             loss = criterion(logits.reshape(-1, logits.size(-1)), targets.reshape(-1))
             if alphas is not None and attn_reg > 0.0:
-                loss = loss + attn_reg * ((1.0 - alphas.sum(dim=1)) ** 2).mean()
+                if alphas.dim() == 3:
+                    valid_mask = (targets != criterion.ignore_index).to(alphas.dtype).unsqueeze(-1)
+                    masked_alphas = alphas * valid_mask
+                else:
+                    masked_alphas = alphas
+                loss = loss + attn_reg * ((1.0 - masked_alphas.sum(dim=1)) ** 2).mean()
 
         non_pad = int((targets != criterion.ignore_index).sum().item())
         total_loss += float(loss.item()) * max(non_pad, 1)
