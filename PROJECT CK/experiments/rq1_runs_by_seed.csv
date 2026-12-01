@@ -1,7 +1,7 @@
-model,seed,best_epoch,stopped_epoch,best_val_loss_total,best_val_ce_loss,best_val_reg_loss,train_loss_at_best
-baseline,42,5,5,2.91418,2.91418,0.0,2.954006
-baseline,123,21,25,2.737107,2.737107,0.0,2.481782
-baseline,2026,22,25,2.736575,2.736575,0.0,2.47496
-attention,42,15,19,3.358314,2.776521,0.581793,2.963124
-attention,123,13,17,3.35569,2.773723,0.581968,3.01052
-attention,2026,15,19,3.35177,2.770025,0.581745,2.958547
+Model,Seed,Best_Epoch,Total_Epochs,Best_Train_Loss,Best_Val_Loss,Best_Val_CE_Loss,Best_Val_Reg_Loss
+Baseline CNN-LSTM,42,22,25,2.4765,2.74283,2.74283,0.0
+Baseline CNN-LSTM,123,21,25,2.481782,2.737107,2.737107,0.0
+Baseline CNN-LSTM,2026,22,25,2.47496,2.736575,2.736575,0.0
+"Show, Attend & Tell",42,15,19,2.963124,3.358314,2.776521,0.581793
+"Show, Attend & Tell",123,13,17,3.01052,3.35569,2.773723,0.581968
+"Show, Attend & Tell",2026,15,19,2.958547,3.35177,2.770025,0.581745

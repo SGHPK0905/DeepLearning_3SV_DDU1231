@@ -7,7 +7,7 @@ class Config:
     SEED = 42
     SEEDS = [42, 123, 2026]
     DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    NUM_WORKERS = 0
+    NUM_WORKERS = 2
     USE_AMP = torch.cuda.is_available()
 
     # Project Metadata & Paths
@@ -43,8 +43,7 @@ class Config:
     EMBED_DIM = 512
     ATTENTION_DIM = 512
     DECODER_DIM = 512
-    DROPOUT = 0.5
-    ATTN_REG = 1.0  # Doubly stochastic attention regularization weight (lambda)
+    DROPOUT = 0.3
 
     # Training
     BATCH_SIZE = 32
@@ -53,7 +52,7 @@ class Config:
     WEIGHT_DECAY = 1e-4
     EPOCHS = 25
     GRAD_CLIP = 5.0
-    PATIENCE = 4  # Early stopping on validation loss
+    PATIENCE = 5  # Early stopping on validation loss / CIDEr
 
     # Decoding & Translation
     BEAM_SIZES = [1, 3, 5, 7]
