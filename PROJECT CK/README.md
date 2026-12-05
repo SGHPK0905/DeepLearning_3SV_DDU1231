@@ -25,8 +25,7 @@
 - **Tập dữ liệu triển khai chính thức:** **Flickr8k** từ [`jxie/flickr8k`](https://huggingface.co/datasets/jxie/flickr8k) theo **Karpathy Split**: `6.000 train` (`29.983` câu) / `1.000 val` (`4.999` câu) / `1.000 test` (`4.999` câu) = `8.000` ảnh, `39.981` captions hợp lệ, từ điển `2.538` tokens (`min_freq = 5`, fit duy nhất trên tập Train, `0` ảnh trùng giữa 3 tập).
 - **Lý do điều chỉnh từ Flickr30k (Proposal) sang Flickr8k:** Phù hợp phần cứng GPU 4GB VRAM (`RTX 3050 Laptop` / `Colab T4`), bảo đảm thực hiện công bằng và đầy đủ `Baseline + Attention (3 seeds) + ViT-B/16 + Ablation Studies`. Hướng mở rộng Flickr30k được phân tích ở Chương 5.
 - **Tài nguyên dung lượng lớn (Dataset gốc & Checkpoints `.pt`):**
-  - Checkpoints Attention 3 seeds (`best_attention_s42.pt`, `best_attention_s123.pt`, `best_attention_s2026.pt`): [Google Drive — Attention Checkpoints](https://drive.google.com/drive/folders/1CLsC3BHQ-lLYA3vC4Rg7AzS3jl57txtC)
-  - Dataset ảnh gốc (`flickr8k_raw.zip`), ResNet-50 cache (`features_resnet50_global.pt`, `features_resnet50_spatial.pt`), `best_baseline_s42.pt`, `vit_s42_best.pt`: lưu trên Google Drive dùng chung của nhóm (liên hệ nhóm trưởng hoặc xem mục Drive trong báo cáo).
+  - Thư mục Google Drive dùng chung của nhóm (`Nhom05_ImageCaptioning_Resources`): [https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY](https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY) (`01_Dataset_Flickr8k/` chứa `flickr8k_raw.zip`, `flickr8k_resnet50_features.zip`; `02_Checkpoints/` chứa weights `baseline_cnn_lstm/`, `attention_cnn_lstm/` và `vit_transformer/`).
 
 ---
 
