@@ -7,8 +7,7 @@
 > **Repository chính thức:** [https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231](https://github.com/SGHPK0905/DeepLearning_3SV_DDU1231)  
 > **Google Drive (Dataset & Checkpoints):** [https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY](https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY)  
 > **Google Sheets (Nhật ký Tiến độ & Thực nghiệm):** [https://docs.google.com/spreadsheets/d/17uQ0Cj97K8SwpARJZLBrKKiDzYJc2RDkT-GkdMcjaT0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/17uQ0Cj97K8SwpARJZLBrKKiDzYJc2RDkT-GkdMcjaT0/edit?usp=sharing)  
-> **Google Docs (Báo cáo trực tuyến):** [https://docs.google.com/document/d/1WILKXIlJS9Yytaxq3tNf_wRlXUXYN2M9wqLmYAfK3Mg/edit?usp=sharing](https://docs.google.com/document/d/1WILKXIlJS9Yytaxq3tNf_wRlXUXYN2M9wqLmYAfK3Mg/edit?usp=sharing)  
-> **Trạng thái hiện tại (Nộp Giữa kỳ — 05/12/2026):** Đã hoàn thành **GĐ 1–GĐ 3** (`EDA & Cache`, `Baseline`, `Bahdanau Attention 3 seeds`, `ViT-B/16 + Transformer`, `Beam Search RQ3`); đang chuẩn bị **GĐ 4** (`Ablation A4`, `VietAI/envit5-translation`, `Web Demo`).  
+> **Trạng thái hiện tại (Nộp Giữa kỳ — 05/12/2026):** Đã hoàn thành **GĐ 1–GĐ 3** (`EDA & Cache`, `Baseline`, `Bahdanau Attention 3 seeds`, `ViT-B/16 + Transformer`, `Beam Search RQ3`); đang chuẩn bị **GĐ 4** (`Ablation A4`, `VietAI/envit5-translation`, `Web Demo` & Báo cáo Cuối kỳ).  
 > **Hạn nộp cuối kỳ chốt cứng:** `14/12/2026`
 
 ---
@@ -30,7 +29,6 @@
 - **Tài nguyên dung lượng lớn & Theo dõi trực tuyến:**
   - **Google Drive (`Nhom05_ImageCaptioning_Resources`):** [https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY](https://drive.google.com/drive/folders/1tZ63WHnXk-Y5Leh_Rw1nejGjJFP_XaLY) (`01_Dataset_Flickr8k/` chứa `flickr8k_raw.zip`, `flickr8k_resnet50_features.zip`; `02_Checkpoints/` chứa weights `baseline_cnn_lstm/`, `attention_cnn_lstm/` và `vit_transformer/`).
   - **Google Sheets (Nhật ký Tiến độ, Thực nghiệm & RQ/Ablation 6 Tabs):** [https://docs.google.com/spreadsheets/d/17uQ0Cj97K8SwpARJZLBrKKiDzYJc2RDkT-GkdMcjaT0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/17uQ0Cj97K8SwpARJZLBrKKiDzYJc2RDkT-GkdMcjaT0/edit?usp=sharing)
-  - **Google Docs (Bản thảo Báo cáo trực tuyến):** [https://docs.google.com/document/d/1WILKXIlJS9Yytaxq3tNf_wRlXUXYN2M9wqLmYAfK3Mg/edit?usp=sharing](https://docs.google.com/document/d/1WILKXIlJS9Yytaxq3tNf_wRlXUXYN2M9wqLmYAfK3Mg/edit?usp=sharing)
 
 ---
 
@@ -138,7 +136,7 @@ PROJECT CK/
 ├── figures/                        # 5 biểu đồ EDA + 2 biểu đồ thực nghiệm (300 DPI)
 ├── references/                     # 9 bài báo khoa học gốc (PDF), README & BibTeX
 ├── checkpoints/                    # Lưu .pt (qua Google Drive)
-├── report/                         # Proposal (.docx/.pdf) & Báo cáo Đồ án (.docx/.pdf)
+├── report/                         # Proposal (.docx/.pdf) — Báo cáo Cuối kỳ hoàn thiện hạn 14/12
 ├── NhatKy_ThucNghiem_CK.xlsx       # Sổ tay theo dõi tiến độ & thực nghiệm (6 tabs)
 ├── requirements.txt
 └── README.md
