@@ -295,8 +295,8 @@ def plot_bilingual_showcase(
         picked = df_trans.head(num_images)
 
     n_rows = len(picked)
-    fig, axes = plt.subplots(n_rows, 3, figsize=(14.4, 3.4 * n_rows), dpi=300,
-                             gridspec_kw={"width_ratios": [1.0, 1.0, 2.25]})
+    fig, axes = plt.subplots(n_rows, 3, figsize=(12.2, 3.15 * n_rows), dpi=300,
+                             gridspec_kw={"width_ratios": [1.0, 1.0, 1.48]})
     if n_rows == 1:
         axes = np.expand_dims(axes, axis=0)
 
@@ -350,16 +350,16 @@ def plot_bilingual_showcase(
         )
         ax2.axis("off")
         ax2.text(
-            0.02, 0.5, box_txt, transform=ax2.transAxes,
-            va="center", ha="left", fontsize=8.8, linespacing=1.32,
+            0.01, 0.5, box_txt, transform=ax2.transAxes,
+            va="center", ha="left", fontsize=9.4, linespacing=1.35,
             bbox=dict(boxstyle="round,pad=0.55", facecolor="#f8fafc", edgecolor="#2b6cb0", lw=1.2),
         )
 
     fig.suptitle(
         "Minh họa trực quan Pipeline 2 Giai đoạn: Show, Attend & Tell (EXP-05, k=3) → VietAI/envit5-translation",
-        fontsize=12.2, fontweight="bold", y=0.992,
+        fontsize=11.8, fontweight="bold", y=0.992,
     )
-    fig.tight_layout(rect=[0, 0, 1, 0.97])
+    fig.tight_layout(rect=[0, 0, 1, 0.968], w_pad=1.0)
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     fig.savefig(out_path, dpi=300)
     plt.close(fig)
