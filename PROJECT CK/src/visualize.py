@@ -410,7 +410,7 @@ def plot_pipeline_diagram(out_path: str) -> None:
 
 
 def plot_tensor_shapes_diagram(out_path: str) -> None:
-    """Hình 3.3: Sơ đồ Tensor Shapes chi tiết của 3 kiến trúc PyTorch."""
+    """Hình 3.3: Sơ đồ kích thước Tensor qua 3 kiến trúc mô hình."""
     from matplotlib.patches import FancyBboxPatch
 
     fig, ax = plt.subplots(figsize=(13.5, 6.2), dpi=300)
@@ -433,31 +433,31 @@ def plot_tensor_shapes_diagram(out_path: str) -> None:
                             arrowprops=dict(arrowstyle="-|>,head_width=0.35,head_length=0.55", lw=1.4, color=ec))
             x += w + 2.4
 
-    lane(38, "Model 1 — BaselineCNNLSTM (5.75M params | Global Feature)", [
+    lane(38, "Model 1: Baseline CNN-LSTM (5.75M params | Global Feature)", [
         ("ResNet-50 Global", "(B, 2048)"),
         ("Linear + Dropout", "(B, 512)"),
-        ("Embed(Captions[:-1])", "(B, T-1, 512)"),
+        ("Word Embedding", "(B, T-1, 512)"),
         ("1-Layer LSTM", "(B, T-1, 512)"),
-        ("Linear Vocab Logits", "(B, T-1, 2538)"),
+        ("Linear Output", "(B, T-1, 2538)"),
     ], "#ebf8ff", "#2b6cb0")
 
-    lane(20, "Model 2 — ShowAttendTell (8.38M params | Spatial 7×7 + A4 layer4)", [
-        ("Image / Spatial Feat", "(B,3,224,224)\n→ (B, 49, 2048)"),
-        ("EncProj + MeanInit", "mem (B,49,512)\nh0,c0 (B, 512)"),
-        ("Bahdanau Attn + β", "alpha (B, 49)\nz_t (B, 512)"),
-        ("LSTMCell([emb; z_t])", "in (B, 1024)\nh_t (B, 512)"),
-        ("Linear Vocab Logits", "(B, T-1, 2538)\nα (B, T-1, 49)"),
+    lane(20, "Model 2: CNN + Bahdanau Attention (Spatial 7×7 | 8.38M Freeze / 31.89M FT)", [
+        ("ResNet-50 (7×7)", "(B, 3, 224, 224)\n→ (B, 49, 2048)"),
+        ("Proj & State Init", "V: (B, 49, 512)\nh0, c0: (B, 512)"),
+        ("Bahdanau Attention", "α_t: (B, 49)\nz_t: (B, 512)"),
+        ("LSTMCell Step", "in: (B, 1024)\nh_t: (B, 512)"),
+        ("Linear Output", "logits: (B, T-1, 2538)\nα: (B, T-1, 49)"),
     ], "#fff5f5", "#c53030")
 
-    lane(2, "Model 3 — ViTTransformerCaptioner (106.40M total / 19.84M train)", [
-        ("Raw RGB Image", "(B, 3, 224, 224)"),
+    lane(2, "Model 3: ViT-B/16 + Transformer Decoder (106.40M total / 19.84M train)", [
+        ("Input RGB Image", "(B, 3, 224, 224)"),
         ("ViT-B/16 Encoder", "(B, 197, 768)\n(196 patch + CLS)"),
-        ("EncProj + LayerNorm", "(B, 197, 512)"),
-        ("4L TransformerDec", "Causal Self+Cross\n(B, T-1, 512)"),
-        ("Norm + Linear Vocab", "(B, T-1, 2538)"),
+        ("Proj + LayerNorm", "(B, 197, 512)"),
+        ("4L Transformer Decoder", "Causal + Cross Attn\n(B, T-1, 512)"),
+        ("Norm + Linear Output", "(B, T-1, 2538)"),
     ], "#f0fff4", "#2f855a")
 
-    fig.suptitle("Hình 3.3: Sơ đồ Kích thước Tensor (Tensor Shapes) thực tế trong src/models/",
+    fig.suptitle("Hình 3.3: Luồng kích thước Tensor qua 3 kiến trúc mô hình",
                  fontsize=12.5, fontweight="bold", y=0.98)
     fig.tight_layout(rect=[0, 0, 1, 0.95])
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
