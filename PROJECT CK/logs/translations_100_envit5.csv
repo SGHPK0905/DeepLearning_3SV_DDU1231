@@ -1,0 +1,101 @@
+﻿STT,Image_ID,Ground_truth_EN,Predicted_EN,Translated_VI,TC1_BaoToanNghia,TC2_TuNhienNguPhap,TC3_PhuHopNguCanh,Diem_TB,PhanLoaiLoi_NhanXet,EN_CIDEr,NMT_latency_ms_avg
+1,flickr8k_07041.jpg,a crowd of people walk down a busy sidewalk,a group of people walking in a city street,Một nhóm người đi bộ trên đường phố,,,,,,1.4284,41.94
+2,flickr8k_07059.jpg,a homeless man in a white cap is standing behind large orange cones,a man wearing a white hat is standing in front of a <unk>,Một người đàn ông đội một chiếc mũ trắng đang đứng trước một,,,,,,0.189,41.94
+3,flickr8k_07064.jpg,two bicycles are standing behind two people sitting on the grass near a body of water,two people ride on a bike,Hai người đi xe đạp.,,,,,,0.1072,41.94
+4,flickr8k_07073.jpg,a boy jumping off of a dock while his friend watches,a woman in a yellow bathing suit is sitting on a dock next to a dock,Một người phụ nữ trong bộ đồ tắm màu vàng đang ngồi trên một bến tàu bên cạnh một bến tàu,,,,,,0.1667,41.94
+5,flickr8k_07077.jpg,a lone snowboarder jumping in the air doing a trick,a snowboarder in a black jacket is jumping over a snowy hill,Một người trượt ván tuyết mặc áo khoác đen đang nhảy qua một ngọn đồi tuyết,,,,,,0.8006,41.94
+6,flickr8k_07080.jpg,a rock climber repels off a rocky wall,a woman in a red shirt is climbing a rope,Một người phụ nữ mặc áo đỏ đang leo dây.,,,,,,0.5829,41.94
+7,flickr8k_07085.jpg,a blonde woman in black jeans is sitting on a wall examining her nails,a woman in a black shirt is sitting on a bench,Một người phụ nữ mặc áo đen đang ngồi trên ghế đá.,,,,,,0.6126,41.94
+8,flickr8k_07095.jpg,a blonde boy stands among people in a shady setting with a large snake wrapped around his chest,two boys are standing in front of a tree,Hai cậu bé đang đứng trước một cái cây.,,,,,,0.0003,41.94
+9,flickr8k_07117.jpg,a man in swim trunks and a red life vest jet skiing,a man in a red shirt is riding a boat on a lake,Một người đàn ông mặc áo đỏ đang đi thuyền trên hồ.,,,,,,0.1439,41.94
+10,flickr8k_07126.jpg,a baby in a white garment holds a flag with crescent moon and star,a young boy in a white shirt holding a baby in his hand,Một cậu bé mặc áo sơ mi trắng cầm một đứa bé trong tay,,,,,,0.7507,41.94
+11,flickr8k_07139.jpg,a group of people stand together and look at the camera,a group of asian girls are standing in front of a train,Một nhóm các cô gái châu á đang đứng trước một đoàn tàu,,,,,,0.0975,41.94
+12,flickr8k_07147.jpg,a boy in a swimsuit jumping into water,a young boy jumps into the water,Một cậu bé nhảy xuống nước,,,,,,2.1974,41.94
+13,flickr8k_07155.jpg,a little boy takes a picture at the park,a young boy holds a camera,Một cậu bé cầm máy ảnh,,,,,,0.3829,41.94
+14,flickr8k_07157.jpg,a boy with an orange shirt smiles while a boy in a blue shirt looks on,a young girl wearing a hat and a hat,Một cô gái trẻ đội mũ và đội mũ,,,,,,0.4032,41.94
+15,flickr8k_07168.jpg,a long haired drummer plays music outdoors,a woman in a red shirt is playing with a <unk>,Một người phụ nữ mặc áo đỏ đang chơi với một,,,,,,0.0023,41.94
+16,flickr8k_07183.jpg,a crowd of dark skinned people standing outside of white tents,a group of people are sitting on a bench,Một nhóm người đang ngồi trên một chiếc ghế dài,,,,,,0.3573,41.94
+17,flickr8k_07184.jpg,two bicycle riders in twilight on the shore,two people are riding a bike through the water,Hai người đang đi xe đạp dưới nước.,,,,,,0.6327,41.94
+18,flickr8k_07185.jpg,a boy enjoys a rain shower,a young boy in red shorts is standing in the water,Một cậu bé mặc quần đùi đỏ đang đứng dưới nước.,,,,,,0.4828,41.94
+19,flickr8k_07211.jpg,a large man dressed in black on a street corner by a red brick building,a man and a woman are walking on a sidewalk,Một người đàn ông và một người phụ nữ đang đi trên vỉa hè,,,,,,0.0764,41.94
+20,flickr8k_07221.jpg,a couple walking down the street carrying bags,a group of people are walking down a city street,Một nhóm người đang đi bộ trên đường phố,,,,,,1.3837,41.94
+21,flickr8k_07238.jpg,a surfer does a flip on a wave,a man is surfing a wave on a surfboard,Một người đàn ông đang lướt sóng trên ván trượt,,,,,,0.615,41.94
+22,flickr8k_07259.jpg,a female walking through grass,a woman stands in a field of a field,a woman standing in a field of a field,,,,,,0.0654,41.94
+23,flickr8k_07287.jpg,a brown dog up to its neck in water,a brown dog is swimming in the water,Một con chó nâu đang bơi trong nước,,,,,,0.5846,41.94
+24,flickr8k_07308.jpg,two cute little girls enjoying corn on the cob,two girls are sitting on a sidewalk,Hai cô gái đang ngồi trên vỉa hè.,,,,,,0.9684,41.94
+25,flickr8k_07314.jpg,a snowboarder flies in the air,a person in a white shirt is doing a trick in the air,Một người mặc áo trắng đang làm trò ảo thuật trên không.,,,,,,0.2083,41.94
+26,flickr8k_07322.jpg,a girl is shaking the water out of her hair,a girl in a bathing suit is standing in the water,Một cô gái trong bộ đồ tắm đang đứng dưới nước,,,,,,0.3242,41.94
+27,flickr8k_07334.jpg,a group of people who are naked and riding bikes in the streets,a man in a red helmet is riding a bike in a parade,Một người đội mũ bảo hiểm màu đỏ đang đi xe đạp trong một cuộc diễu hành,,,,,,0.1441,41.94
+28,flickr8k_07341.jpg,a child is holding a colorful object and overlooking a crowd of people while sitting on the shoulders of an older person,a little girl in a white shirt is playing with a colorful <unk>,Một cô bé mặc áo sơ mi trắng đang chơi với một bản nhạc sặc sỡ,,,,,,0.203,41.94
+29,flickr8k_07346.jpg,a dog corners a little girl next to a police cruiser,a white dog is standing on a sidewalk with a white and white dog in the background,Một con chó trắng đang đứng trên vỉa hè với một con chó trắng và trắng ở phía sau,,,,,,0.1074,41.94
+30,flickr8k_07353.jpg,a boy is kissing a woman on the cheek next to a girl who is wide eyed and sticking out her tongue,two boys are looking at the camera,Hai cậu bé đang nhìn vào máy quay.,,,,,,0.085,41.94
+31,flickr8k_07358.jpg,a lady in an orange dress rides a ride at the fair,a child in a yellow shirt is jumping on a colorful <unk>,Một đứa trẻ mặc áo vàng đang nhảy trên một bức tranh sặc sỡ,,,,,,0.0041,41.94
+32,flickr8k_07373.jpg,a closeup of a white dog that is laying its head on its paws,a white dog with a red collar is running on the grass,Một con chó trắng với cổ áo màu đỏ đang chạy trên cỏ.,,,,,,0.401,41.94
+33,flickr8k_07385.jpg,airplane emitting heavy red colored smoke,a group of people are sitting on the side of a waterfall,Một nhóm người đang ngồi bên cạnh một thác nước,,,,,,0.0004,41.94
+34,flickr8k_07391.jpg,a man in a crowd wears a red hat and a red bandanna over his face,a man wearing a red hat and a hat hat,Một người đàn ông đội mũ đỏ và đội mũ,,,,,,0.8004,41.94
+35,flickr8k_07396.jpg,a man in a red jacket stands near a yellow kayak,a man in a red jacket stands on a rock,Một người đàn ông mặc áo khoác đỏ đứng trên một tảng đá,,,,,,1.6657,41.94
+36,flickr8k_07412.jpg,a brown black and white dog runs along on the gravel,a black and white dog is running with a toy in its mouth,Một con chó đen trắng đang chạy với một món đồ chơi trong miệng,,,,,,0.4321,41.94
+37,flickr8k_07414.jpg,two men are standing beside a sign that says jesus or hell,a man in a white shirt is standing in front of a <unk> <unk>,Một người đàn ông mặc áo sơ mi trắng đang đứng trước một,,,,,,0.1301,41.94
+38,flickr8k_07419.jpg,a child plays on playground equipment,a little girl in a green shirt is smiling on the top of a playground,Một bé gái mặc áo sơ mi xanh đang mỉm cười trên sân chơi,,,,,,0.3197,41.94
+39,flickr8k_07422.jpg,a dog catches a ball in its mouth,a white dog is jumping up to catch a yellow ball,Một con chó trắng đang nhảy lên để bắt một quả bóng vàng,,,,,,1.2967,41.94
+40,flickr8k_07429.jpg,a black and white dog is playing in a pond or creek,a black and white dog is running through the water,Một con chó trắng đen đang chạy băng qua mặt nước.,,,,,,1.837,41.94
+41,flickr8k_07431.jpg,a man fly fishes in a large river,a man is sitting on the edge of a river,Một người đàn ông đang ngồi trên bờ sông,,,,,,0.7839,41.94
+42,flickr8k_07445.jpg,an older man with white hair a blue jacket and a bright red hat,a person wearing a red hat and a hat is looking at the camera,Một người đội mũ đỏ và một cái mũ đang nhìn vào máy ảnh.,,,,,,1.5935,41.94
+43,flickr8k_07450.jpg,a girl in a field with a yellow scarf,a girl in a yellow dress is jumping over a field,Một cô gái mặc váy vàng đang nhảy qua cánh đồng.,,,,,,0.785,41.94
+44,flickr8k_07455.jpg,a man and a woman sitting on a bench,a group of people sit on a bench,Một nhóm người ngồi trên băng ghế,,,,,,1.101,41.94
+45,flickr8k_07460.jpg,a child in a black cap sleeping across two chairs,a man is sitting on a couch with a <unk> in the background,Một người đàn ông đang ngồi trên ghế với một  ở phía sau,,,,,,0.0124,41.94
+46,flickr8k_07464.jpg,a child in a white shirt and brown pants is walking through an uncut field,a young boy in a green shirt is running through a field,Một cậu bé mặc áo xanh đang chạy qua một cánh đồng,,,,,,0.9171,41.94
+47,flickr8k_07470.jpg,a basketball game,a group of basketball players in a basketball game,Một nhóm các cầu thủ bóng rổ trong một trận bóng rổ,,,,,,1.9031,41.94
+48,flickr8k_07475.jpg,two men sitting on the bank of a lake with an ice chest,a group of people sit on the beach,Một nhóm người ngồi trên bãi biển,,,,,,0.129,41.94
+49,flickr8k_07479.jpg,a boy plays a game with wooden blocks,a man and a woman sit on a table,Một người đàn ông và một người phụ nữ ngồi trên bàn.,,,,,,0.2138,41.94
+50,flickr8k_07506.jpg,a brown and white greyhound wearing a red number five is caught in midair racing,a dog wearing a muzzle is running on a track,Một con chó đeo rọ mõm đang chạy trên đường ray,,,,,,0.6545,41.94
+51,flickr8k_07517.jpg,a child riding a scooter indoors,a little girl in a red dress is playing with a toy,Một cô bé mặc váy đỏ đang chơi với một món đồ chơi,,,,,,0.3567,41.94
+52,flickr8k_07523.jpg,a man wearing goggles snowboards on a half pipe,a man in a blue jacket is snowboarding on a snowboard,Một người đàn ông mặc áo khoác màu xanh đang trượt tuyết trên một tấm ván trượt tuyết,,,,,,0.3509,41.94
+53,flickr8k_07552.jpg,a child plays outdoors near a group of people who are mostly seated,a little boy in a blue shirt and jeans is sitting on a bench in front of a group of people,Một cậu bé mặc áo sơ mi xanh và quần jeans đang ngồi trên băng ghế trước một nhóm người.,,,,,,0.2439,41.94
+54,flickr8k_07591.jpg,a boxer in black trunks taking a swing at a boxer in white trunks,two men are playing in a field,Hai người đàn ông đang chơi trên một cánh đồng.,,,,,,0.0973,41.94
+55,flickr8k_07593.jpg,a man snowboards,a snowboarder in a red jacket is skiing down a snowy hill,Một vận động viên trượt tuyết mặc áo khoác đỏ đang trượt tuyết xuống một ngọn đồi tuyết,,,,,,0.8864,41.94
+56,flickr8k_07596.jpg,a black dog paddles behind a black cat in a body of water,a black dog is swimming in a pool,Một con chó đen đang bơi trong hồ,,,,,,2.3685,41.94
+57,flickr8k_07620.jpg,a man is roping a bull in a rodeo while others in cowboy hats watch,a man and a black horse at a bull,Một người đàn ông và một con ngựa đen với một con bò,,,,,,0.7152,41.94
+58,flickr8k_07633.jpg,two boys stand in an ocean as the sun sets,a man is walking through the water,Một người đàn ông đang đi trên mặt nước.,,,,,,0.3067,41.94
+59,flickr8k_07636.jpg,a black and grey dog is playing with a blue ball outside,a black and black dog is playing with a soccer ball,Một con chó đen và đen đang chơi bóng đá,,,,,,2.0156,41.94
+60,flickr8k_07643.jpg,one girl is wearing a white t shirt with red sleeves the other has words on hers,two young girls are posing for the camera,Hai cô gái trẻ đang tạo dáng trước ống kính,,,,,,0.2855,41.94
+61,flickr8k_07655.jpg,a brown and black dog fetching a blue toy,a brown and black dog is running on the grass,Một con chó nâu đen đang chạy trên cỏ.,,,,,,0.8619,41.94
+62,flickr8k_07656.jpg,children sit in a classroom holding slates,two boys are playing in a pool,Hai cậu bé đang chơi ở bể bơi.,,,,,,0.027,41.94
+63,flickr8k_07660.jpg,two females are standing next to each other and appear to be unexcited,a woman in a black and white shirt is standing next to a woman wearing a black dress,Một người phụ nữ mặc áo sơ mi đen trắng đứng cạnh một người phụ nữ mặc váy đen,,,,,,0.1381,41.94
+64,flickr8k_07669.jpg,a snowboarder going over a cliff,a person is standing on a snowy hill in front of a tree,Một người đang đứng trên một ngọn đồi tuyết trắng trước một cái cây,,,,,,0.0024,41.94
+65,flickr8k_07671.jpg,a woman in a blue sweater with a blue scarf around her head,a woman in a red jacket is looking at the camera,Một người phụ nữ mặc áo khoác đỏ đang nhìn vào máy ảnh.,,,,,,0.6274,41.94
+66,flickr8k_07681.jpg,a boy holding a plate over his head,a boy in a blue shirt is standing in front of a <unk>,Một cậu bé mặc áo xanh đang đứng trước một chiếc,,,,,,0.1464,41.94
+67,flickr8k_07690.jpg,a brown dog carries an object in its mouth on a snowy hillside,a brown and white dog is running through the snow,Một con chó trắng và nâu đang chạy trong tuyết.,,,,,,1.0672,41.94
+68,flickr8k_07695.jpg,a group of people are walking while holding numerous baskets and rugs,a person wearing a red hat and a hat is walking on a sidewalk,Một người đội mũ đỏ đang đi trên vỉa hè.,,,,,,0.1474,41.94
+69,flickr8k_07698.jpg,a bunch of men play rugby on a muddy field,a group of men playing soccer,Một nhóm đàn ông chơi bóng đá,,,,,,1.0492,41.94
+70,flickr8k_07712.jpg,a small dog leaps across a brown pillow,a brown and white dog is jumping on a bed,Một con chó trắng và nâu nhảy lên giường,,,,,,0.4186,41.94
+71,flickr8k_07714.jpg,a boy dribbles a basketball in the gymnasium,a little boy in a red shirt is running on a basketball court,Một cậu bé mặc áo đỏ đang chạy trên sân bóng rổ,,,,,,1.313,41.94
+72,flickr8k_07716.jpg,a boy in a baseball uniform runs the bases,a baseball player in a red uniform and a white shirt is playing on a baseball field,Một cầu thủ bóng chày mặc đồng phục đỏ và áo sơ mi trắng đang chơi trên sân bóng chày,,,,,,0.8193,41.94
+73,flickr8k_07720.jpg,a girl s hands another person s feet and a boy playing bongo drums sit on a picnic table,a man is sitting on a bench,Một người đàn ông đang ngồi trên ghế đá,,,,,,0.6228,41.94
+74,flickr8k_07722.jpg,a man and a woman at the waterfront,a man in a black shirt is looking at the water,Một người đàn ông mặc áo đen đang nhìn xuống nước.,,,,,,0.4442,41.94
+75,flickr8k_07739.jpg,a man playing cricket his bat pointed to the sky,a man in a white and white hat is swinging a baseball,Một người đàn ông đội mũ trắng đang vung vẩy quả bóng chày,,,,,,0.395,41.94
+76,flickr8k_07759.jpg,an older child watching a toddler play with a long spring inside a house,two little girls are playing with a <unk>,Hai cô bé đang chơi với một,,,,,,0.2772,41.94
+77,flickr8k_07763.jpg,a black dog jumping,a dog is running in the woods,Một con chó đang chạy trong rừng,,,,,,0.6013,41.94
+78,flickr8k_07771.jpg,a guy rowing a yellow canoe down a river,a man in a yellow jacket is paddling a canoe on a lake,Một người đàn ông mặc áo khoác vàng chèo xuồng trên hồ.,,,,,,0.9702,41.94
+79,flickr8k_07772.jpg,a man and a dog running across shallow water on a beach,a man and a dog run through the water,Một người đàn ông và một con chó chạy trên mặt nước.,,,,,,0.5595,41.94
+80,flickr8k_07776.jpg,a man on a motorized bike rides across a dirt road,a person in a red helmet is riding a dirt bike,Một người đội mũ bảo hiểm màu đỏ đang đi một chiếc xe đạp địa hình,,,,,,1.8588,41.94
+81,flickr8k_07777.jpg,a boy jumps into water fully clothed,a man and a boy are standing in a fountain,Một người đàn ông và một cậu bé đang đứng trong một đài phun nước,,,,,,0.1676,41.94
+82,flickr8k_07798.jpg,a girl with a nose ring earring and mohawk,a woman with a red scarf and a scarf,Một người phụ nữ với khăn quàng đỏ và khăn quàng,,,,,,0.0595,41.94
+83,flickr8k_07804.jpg,a woman is walking away on a wooden walkway through a field of golden plants,a man and a woman are sitting on a dock near a lake,Một người đàn ông và một người phụ nữ đang ngồi trên một bến tàu gần một cái hồ,,,,,,0.1544,41.94
+84,flickr8k_07819.jpg,a child in an orange shirt with a book,a little boy in a yellow shirt is sitting on a <unk>,Một cậu bé mặc áo sơ mi vàng đang ngồi trên một chiếc,,,,,,0.1549,41.94
+85,flickr8k_07823.jpg,a break dancer spins on his head outside as onlookers watch the performance,a group of people are walking on a street,Một nhóm người đang đi trên đường,,,,,,0.1678,41.94
+86,flickr8k_07830.jpg,a girl in a blue and white uniform tags someone in a black and red uniform,a woman in a red uniform is playing with a ball in a field,Một người phụ nữ mặc đồng phục đỏ đang chơi với một quả bóng trên sân,,,,,,0.618,41.94
+87,flickr8k_07835.jpg,a blonde boy wearing a blue life vest and camo shorts jumps off a diveboard into a blue lake,a man is jumping into the water,Một người đàn ông đang nhảy xuống nước.,,,,,,0.3295,41.94
+88,flickr8k_07846.jpg,a blue jeep sits in the middle of a stream running through a forested area,a car in the water,Một chiếc xe hơi dưới nước,,,,,,0.0232,41.94
+89,flickr8k_07856.jpg,a man does a handstand in the sand,a man is standing on a beach with a stick in the background,Một người đàn ông đứng trên bãi biển với một cây gậy ở phía sau,,,,,,0.3795,41.94
+90,flickr8k_07875.jpg,a group of men hold up a man to get a rugby ball,a group of men playing soccer,Một nhóm đàn ông chơi bóng đá,,,,,,0.3618,41.94
+91,flickr8k_07886.jpg,a brown and white dog is running with its mouth open accross a field,a white dog runs through a field,Một con chó trắng chạy qua cánh đồng,,,,,,0.5464,41.94
+92,flickr8k_07889.jpg,a person is skijoring with a dog in the mountains,a man and a dog in the snow,Một người đàn ông và một con chó trong tuyết,,,,,,0.5617,41.94
+93,flickr8k_07893.jpg,a large dog sniffing a smaller dog outside,a golden retriever is standing on a bench with a yellow collar,Một chú chó golden retriever đang đứng trên một chiếc ghế dài với một chiếc cổ áo màu vàng.,,,,,,0.2773,41.94
+94,flickr8k_07918.jpg,a girl in pink polka dots looks at a horse,a little girl in a pink dress is standing on a wooden fence,Một cô bé mặc váy hồng đang đứng trên một hàng rào gỗ.,,,,,,0.6777,41.94
+95,flickr8k_07922.jpg,a woman playing an acoustic guitar with a microphone,a woman plays a guitar,Một người phụ nữ chơi guitar,,,,,,0.9654,41.94
+96,flickr8k_07932.jpg,a cop stands in front of a car on a busy street,a group of people stand on a street,Một nhóm người đứng trên đường,,,,,,0.1422,41.94
+97,flickr8k_07950.jpg,an extremely wet woman is wading in front of a waterfall,a girl in a black and white bathing suit is standing on a waterfall,Một cô gái trong bộ đồ tắm đen trắng đang đứng trên một thác nước,,,,,,0.8438,41.94
+98,flickr8k_07963.jpg,a dark haired man wearing a brown shirt is free climbing a grey stone wall,a man climbing a rock wall,Một người đàn ông leo lên bức tường đá,,,,,,2.3866,41.94
+99,flickr8k_07964.jpg,a fluffy white dog runs through the woods with his ears flapping in the breeze,a white dog runs through the grass,Một con chó trắng chạy xuyên qua cỏ,,,,,,1.6398,41.94
+100,flickr8k_07979.jpg,a group of children are raising their hands in the air,a group of children are posing for a picture of the camera,Một nhóm trẻ em đang tạo dáng cho một bức ảnh của máy ảnh,,,,,,0.6107,41.94
