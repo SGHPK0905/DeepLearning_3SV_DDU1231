@@ -142,4 +142,4 @@ PROJECT CK/
 └── README.md
 ```
 
-*Ghi chú tiến độ Giai đoạn 4 (sẽ hoàn thiện tiếp trước `14/12/2026`):* `src/translation.py` (`VietAI/envit5-translation`), chấm thủ công 100 ảnh Test, `notebooks/` (phân tích lỗi & attention heatmap), `app/app.py` (Web Demo Streamlit/Gradio) và Slide/Poster cuối kỳ.
+*Ghi chú tiến độ Giai đoạn 4 (sẽ hoàn thiện tiếp trước `14/12/2026`):* `src/translation.py` (`VietAI/envit5-translation`), chấm thủ công 100 ảnh Test, phân tích lỗi En–Vi, `app/app.py` (Web Demo Gradio) và Slide/Poster cuối kỳ.
