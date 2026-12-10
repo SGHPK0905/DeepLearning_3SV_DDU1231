@@ -295,8 +295,8 @@ def plot_bilingual_showcase(
         picked = df_trans.head(num_images)
 
     n_rows = len(picked)
-    fig, axes = plt.subplots(n_rows, 3, figsize=(13.8, 3.3 * n_rows), dpi=300,
-                             gridspec_kw={"width_ratios": [1.0, 1.0, 1.85]})
+    fig, axes = plt.subplots(n_rows, 3, figsize=(14.4, 3.4 * n_rows), dpi=300,
+                             gridspec_kw={"width_ratios": [1.0, 1.0, 2.25]})
     if n_rows == 1:
         axes = np.expand_dims(axes, axis=0)
 
@@ -340,19 +340,19 @@ def plot_bilingual_showcase(
 
         cider_val = row.get("EN_CIDEr", np.nan)
         cider_str = f" | CIDEr={float(cider_val):.2f}" if pd.notna(cider_val) else ""
-        gt_wrap = "\n   ".join(textwrap.wrap(str(row["Ground_truth_EN"]), 52))
-        en_wrap = "\n   ".join(textwrap.wrap(str(row["Predicted_EN"]), 52))
-        vi_wrap = "\n   ".join(textwrap.wrap(str(row["Translated_VI"]), 52))
+        gt_wrap = "\n   ".join(textwrap.wrap(str(row["Ground_truth_EN"]), 42))
+        en_wrap = "\n   ".join(textwrap.wrap(str(row["Predicted_EN"]), 42))
+        vi_wrap = "\n   ".join(textwrap.wrap(str(row["Translated_VI"]), 42))
         box_txt = (
-            f"GT (EN): {gt_wrap}\n\n"
+            f"GT (EN):\n   {gt_wrap}\n\n"
             f"PyTorch EN (EXP-05, k=3{cider_str}):\n   {en_wrap}\n\n"
             f"EnViT5 VI:\n   {vi_wrap}"
         )
         ax2.axis("off")
         ax2.text(
             0.02, 0.5, box_txt, transform=ax2.transAxes,
-            va="center", ha="left", fontsize=9.2, linespacing=1.35,
-            bbox=dict(boxstyle="round,pad=0.6", facecolor="#f8fafc", edgecolor="#2b6cb0", lw=1.2),
+            va="center", ha="left", fontsize=8.8, linespacing=1.32,
+            bbox=dict(boxstyle="round,pad=0.55", facecolor="#f8fafc", edgecolor="#2b6cb0", lw=1.2),
         )
 
     fig.suptitle(
