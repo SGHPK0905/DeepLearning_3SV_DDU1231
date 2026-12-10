@@ -1,0 +1,31 @@
+[
+  {
+    "timestamp": "2026-12-10 19:32:07",
+    "run_name": "EXP-02a_attention_s42_e2e",
+    "checkpoint": "checkpoints/best_attention_s42.pt",
+    "model_class": "src.models.attention_model.ShowAttendTell",
+    "seed": 42,
+    "split": "test",
+    "num_images": 1000,
+    "beam_size": 3,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0,
+    "BLEU-1": 0.639543,
+    "BLEU-2": 0.462899,
+    "BLEU-3": 0.32838,
+    "BLEU-4": 0.228859,
+    "METEOR": 0.431395,
+    "ROUGE-L": 0.476422,
+    "CIDEr": 0.578528,
+    "meteor_backend": "nltk",
+    "latency_ms_mean": 39.683,
+    "latency_ms_median": 39.408,
+    "latency_ms_p95": 50.353,
+    "latency_scope": "end_to_end (load+preprocess+ResNet-50+decode)",
+    "device": "cuda (NVIDIA GeForce RTX 3050 Laptop GPU)",
+    "params_M": 8.377,
+    "avg_caption_len": 10.15,
+    "vocab_coverage": 307,
+    "predictions_csv": "logs\\predictions\\EXP-02a_attention_s42_e2e_test_k3.csv"
+  }
+]

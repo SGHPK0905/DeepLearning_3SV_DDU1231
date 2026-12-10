@@ -43,6 +43,7 @@ class ShowAttendTell(nn.Module):
         attention_dim: int = 512,
         dropout: float = 0.5,
         finetune_encoder: bool = False,
+        pretrained_cnn: bool = True,
         pad_idx: int = 0,
         start_idx: int = 1,
         end_idx: int = 2,
@@ -54,15 +55,20 @@ class ShowAttendTell(nn.Module):
         self.hidden_dim = hidden_dim
         self.attention_dim = attention_dim
         self.finetune_encoder = finetune_encoder
-        self.input_type = "spatial"
+        self.input_type = "image" if finetune_encoder else "spatial"
         self.pad_idx = pad_idx
         self.start_idx = start_idx
         self.end_idx = end_idx
 
         self.cnn_encoder: Optional[nn.Module] = None
         if self.finetune_encoder:
-            backbone = resnet50(weights=ResNet50_Weights.IMAGENET1K_V2)
+            weights = ResNet50_Weights.IMAGENET1K_V2 if pretrained_cnn else None
+            backbone = resnet50(weights=weights)
+            # Chỉ mở khóa layer4 (block cuối), đóng băng conv1..layer3 cho Ablation A4
             self.cnn_encoder = nn.Sequential(*list(backbone.children())[:-2])
+            for layer in list(self.cnn_encoder.children())[:-1]:
+                for param in layer.parameters():
+                    param.requires_grad = False
 
         self.enc_proj = nn.Linear(feat_dim, embed_dim)
         self.enc_dropout = nn.Dropout(dropout)
@@ -88,6 +94,14 @@ class ShowAttendTell(nn.Module):
         self.lstm_cell = nn.LSTMCell(embed_dim + embed_dim, hidden_dim)
         self.out_dropout = nn.Dropout(dropout)
         self.fc_out = nn.Linear(hidden_dim, vocab_size)
+
+    def train(self, mode: bool = True):
+        super().train(mode)
+        # Giữ thống kê BatchNorm của các tầng đóng băng (conv1..layer3) ở chế độ eval
+        if mode and self.cnn_encoder is not None:
+            for layer in list(self.cnn_encoder.children())[:-1]:
+                layer.eval()
+        return self
 
     def encode_visual(self, visual: torch.Tensor) -> torch.Tensor:
         if visual.dim() == 4:

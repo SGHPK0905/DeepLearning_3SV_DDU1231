@@ -195,7 +195,32 @@ def test_show_attend_tell_train_and_beam_search_inference() -> None:
         assert torch.allclose(beam_res.alphas.sum(dim=-1), torch.ones(len(beam_res.tokens)), atol=1e-4)
 
 
+def test_attention_a4_partial_finetune() -> None:
+    """Kiểm thử Ablation A4: chỉ mở khóa layer4 của ResNet-50, nhận đầu vào ảnh 4D và tách encoder_lr."""
+    m = ShowAttendTell(vocab_size=50, embed_dim=32, hidden_dim=32, attention_dim=32,
+                       finetune_encoder=True, pretrained_cnn=False)
+    assert m.input_type == "image"
+    frozen = [n for n, p in m.cnn_encoder.named_parameters() if not p.requires_grad]
+    trainable = [n for n, p in m.cnn_encoder.named_parameters() if p.requires_grad]
+    assert frozen and all(not n.startswith("7.") for n in frozen)
+    assert trainable and all(n.startswith("7.") for n in trainable)
+
+    args = build_parser().parse_args([
+        "--model", "attention", "--finetune_encoder", "--lr", "4e-4", "--encoder_lr", "1e-5"
+    ])
+    opt = train_mod.build_optimizer(m, args)
+    assert len(opt.param_groups) == 2
+    assert opt.param_groups[0]["lr"] == 4e-4
+    assert opt.param_groups[1]["lr"] == 1e-5
+
+    img = torch.randn(2, 3, 224, 224)
+    caps = torch.tensor([[1, 5, 6, 2], [1, 7, 2, 0]], dtype=torch.long)
+    logits, alphas = m(img, caps, torch.tensor([4, 3]))
+    assert logits.shape == (2, 3, 50) and alphas.shape == (2, 3, 49)
+
+
 if __name__ == "__main__":
     run_all_checks()
     test_show_attend_tell_train_and_beam_search_inference()
-    print("[7/7 PASS] ShowAttendTell tích hợp train.py + Beam Search inference.py thành công!")
+    test_attention_a4_partial_finetune()
+    print("[8/8 PASS] ShowAttendTell (A1 + A4 layer4 fine-tune) tích hợp train.py + inference.py thành công!")

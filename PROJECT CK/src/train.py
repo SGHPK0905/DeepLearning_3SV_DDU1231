@@ -174,7 +174,7 @@ def build_optimizer(model: nn.Module, args):
     for name, param in model.named_parameters():
         if not param.requires_grad:
             continue
-        if name.startswith("encoder.") or ".encoder." in name:
+        if name.startswith(("encoder.", "cnn_encoder.")) or ".encoder." in name:
             enc_params.append(param)
         else:
             dec_params.append(param)

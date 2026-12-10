@@ -1,0 +1,31 @@
+[
+  {
+    "timestamp": "2026-12-10 19:31:09",
+    "run_name": "EXP-01_baseline_e2e",
+    "checkpoint": "checkpoints/best_baseline_s42.pt",
+    "model_class": "src.models.baseline_cnn_lstm.ShowAndTell",
+    "seed": 42,
+    "split": "test",
+    "num_images": 1000,
+    "beam_size": 3,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0,
+    "BLEU-1": 0.630478,
+    "BLEU-2": 0.45082,
+    "BLEU-3": 0.316308,
+    "BLEU-4": 0.220021,
+    "METEOR": 0.430655,
+    "ROUGE-L": 0.476593,
+    "CIDEr": 0.573558,
+    "meteor_backend": "nltk",
+    "latency_ms_mean": 29.857,
+    "latency_ms_median": 30.215,
+    "latency_ms_p95": 40.812,
+    "latency_scope": "end_to_end (load+preprocess+ResNet-50+decode)",
+    "device": "cuda (NVIDIA GeForce RTX 3050 Laptop GPU)",
+    "params_M": 5.752,
+    "avg_caption_len": 10.66,
+    "vocab_coverage": 288,
+    "predictions_csv": "logs\\predictions\\EXP-01_baseline_e2e_test_k3.csv"
+  }
+]
