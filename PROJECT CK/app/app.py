@@ -38,7 +38,7 @@ from src.inference import (  # noqa: E402
     prepare_visual_from_image,
 )
 
-DEFAULT_CKPT = "best_attention_s42.pt"
+DEFAULT_CKPT = "EXP-05_attn_finetune_s42_best.pt"
 DEVICE = Config.DEVICE
 
 # --------------------------------------------------------------------------- cache tài nguyên
@@ -51,8 +51,8 @@ def list_checkpoints() -> List[str]:
         os.path.join(Config.CHECKPOINTS_DIR, "*.pth")
     )
     names = sorted(os.path.basename(p) for p in paths)
-    # đưa model Attention (có heatmap) lên đầu danh sách
-    names.sort(key=lambda n: (0 if n == DEFAULT_CKPT else 1 if "attention" in n else 2, n))
+    # Ưu tiên model tốt nhất (EXP-05 A4) và các model Attention (có heatmap) lên đầu danh sách
+    names.sort(key=lambda n: (0 if n == DEFAULT_CKPT else 1 if ("attention" in n or "attn" in n) else 2, n))
     return names
 
 
@@ -156,7 +156,7 @@ def run_pipeline(image, ckpt_name: str, beam_size, do_translate: bool, raw_grid:
         torch.cuda.synchronize()
     t0 = time.perf_counter()
     visual = prepare_visual_from_image(image, meta["input_type"], encoder, DEVICE)
-    result = generate_caption(model, visual, vocab, beam_size=k, no_repeat_ngram_size=3)
+    result = generate_caption(model, visual, vocab, beam_size=k, no_repeat_ngram_size=3, ban_unk=True)
     if DEVICE.type == "cuda":
         torch.cuda.synchronize()
     cap_ms = (time.perf_counter() - t0) * 1000.0
